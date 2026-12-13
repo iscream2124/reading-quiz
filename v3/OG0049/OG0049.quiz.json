@@ -1,0 +1,1021 @@
+{
+  "schemaVersion": "quiz-v3.0",
+  "story": {
+    "storyId": "OG0049",
+    "title": "The Mystery of the Deep: The Lost Light",
+    "level": "Level 3",
+    "text": "SC01_ST01_N = Deep, deep below, the ocean was as black as ink.\nSC01_ST02_N = No sunlight could reach this world.\nSC02_ST01_N = \"Look there!\"\nSC02_ST02_N = Captain Kira pointed.\nSC02_ST03_N = A tiny golden light moved through the sea snow.\nSC03_ST01_N = Beside her, Toby the young diver pressed his face to the glass.\nSC03_ST02_N = \"It's moving!\"\nSC04_ST01_N = The Aurora submarine turned toward the strange light.\nSC04_ST02_N = It followed the light into the dark canyon.\nSC05_ST01_N = It was an anglerfish, the queen of the deep.\nSC05_ST02_N = But her magic lamp was fading.\nSC06_ST01_N = A thick plastic bag covered her head.\nSC06_ST02_N = It dimmed her glowing light.\nSC07_ST01_N = The fish bumped into rocks.\nSC07_ST02_N = She was lost and hungry because of all the drifting waste.\nSC08_ST01_N = Suddenly, a strong current pulled the fish.\nSC08_ST02_N = She was heading toward a jagged cave!\nSC09_ST01_N = \"We must act now!\"\nSC09_ST02_N = Captain Kira cried.\nSC09_ST03_N = Diver Toby opened the submarine's silver robot arms.\nSC10_ST01_N = The submarine shook in the wild water.\nSC10_ST02_N = \"Hold on!\"\nSC10_ST03_N = Toby said.\nSC10_ST04_N = Kira held the wheel tight.\nSC11_ST01_N = The robot arm moved like a dancer.\nSC11_ST02_N = It reached out and caught the edge of the bag.\nSC12_ST01_N = With a soft tug, the plastic bag came off.\nSC12_ST02_N = The machine collected the dangerous waste.\nSC13_ST01_N = Instantly, the fish's lamp shone like a star.\nSC13_ST02_N = The darkness faded away in a golden glow.\nSC14_ST01_N = The anglerfish wiggled her fins.\nSC14_ST02_N = She looked at the submarine as if saying, \"Thank you.\"\nSC15_ST01_N = \"Her light is back,\" Kira whispered.\nSC15_ST02_N = Toby smiled at the glowing sea.\nSC16_ST01_N = The Aurora moved on to the next job.\nSC16_ST02_N = One small light was enough to light the way.",
+    "scenes": [
+      {
+        "sceneId": "SC01",
+        "sentences": [
+          {
+            "sentenceId": "SC01_ST01_N",
+            "text": "Deep, deep below, the ocean was as black as ink."
+          },
+          {
+            "sentenceId": "SC01_ST02_N",
+            "text": "No sunlight could reach this world."
+          }
+        ]
+      },
+      {
+        "sceneId": "SC02",
+        "sentences": [
+          {
+            "sentenceId": "SC02_ST01_N",
+            "text": "\"Look there!\""
+          },
+          {
+            "sentenceId": "SC02_ST02_N",
+            "text": "Captain Kira pointed."
+          },
+          {
+            "sentenceId": "SC02_ST03_N",
+            "text": "A tiny golden light moved through the sea snow."
+          }
+        ]
+      },
+      {
+        "sceneId": "SC03",
+        "sentences": [
+          {
+            "sentenceId": "SC03_ST01_N",
+            "text": "Beside her, Toby the young diver pressed his face to the glass."
+          },
+          {
+            "sentenceId": "SC03_ST02_N",
+            "text": "\"It's moving!\""
+          }
+        ]
+      },
+      {
+        "sceneId": "SC04",
+        "sentences": [
+          {
+            "sentenceId": "SC04_ST01_N",
+            "text": "The Aurora submarine turned toward the strange light."
+          },
+          {
+            "sentenceId": "SC04_ST02_N",
+            "text": "It followed the light into the dark canyon."
+          }
+        ]
+      },
+      {
+        "sceneId": "SC05",
+        "sentences": [
+          {
+            "sentenceId": "SC05_ST01_N",
+            "text": "It was an anglerfish, the queen of the deep."
+          },
+          {
+            "sentenceId": "SC05_ST02_N",
+            "text": "But her magic lamp was fading."
+          }
+        ]
+      },
+      {
+        "sceneId": "SC06",
+        "sentences": [
+          {
+            "sentenceId": "SC06_ST01_N",
+            "text": "A thick plastic bag covered her head."
+          },
+          {
+            "sentenceId": "SC06_ST02_N",
+            "text": "It dimmed her glowing light."
+          }
+        ]
+      },
+      {
+        "sceneId": "SC07",
+        "sentences": [
+          {
+            "sentenceId": "SC07_ST01_N",
+            "text": "The fish bumped into rocks."
+          },
+          {
+            "sentenceId": "SC07_ST02_N",
+            "text": "She was lost and hungry because of all the drifting waste."
+          }
+        ]
+      },
+      {
+        "sceneId": "SC08",
+        "sentences": [
+          {
+            "sentenceId": "SC08_ST01_N",
+            "text": "Suddenly, a strong current pulled the fish."
+          },
+          {
+            "sentenceId": "SC08_ST02_N",
+            "text": "She was heading toward a jagged cave!"
+          }
+        ]
+      },
+      {
+        "sceneId": "SC09",
+        "sentences": [
+          {
+            "sentenceId": "SC09_ST01_N",
+            "text": "\"We must act now!\""
+          },
+          {
+            "sentenceId": "SC09_ST02_N",
+            "text": "Captain Kira cried."
+          },
+          {
+            "sentenceId": "SC09_ST03_N",
+            "text": "Diver Toby opened the submarine's silver robot arms."
+          }
+        ]
+      },
+      {
+        "sceneId": "SC10",
+        "sentences": [
+          {
+            "sentenceId": "SC10_ST01_N",
+            "text": "The submarine shook in the wild water."
+          },
+          {
+            "sentenceId": "SC10_ST02_N",
+            "text": "\"Hold on!\""
+          },
+          {
+            "sentenceId": "SC10_ST03_N",
+            "text": "Toby said."
+          },
+          {
+            "sentenceId": "SC10_ST04_N",
+            "text": "Kira held the wheel tight."
+          }
+        ]
+      },
+      {
+        "sceneId": "SC11",
+        "sentences": [
+          {
+            "sentenceId": "SC11_ST01_N",
+            "text": "The robot arm moved like a dancer."
+          },
+          {
+            "sentenceId": "SC11_ST02_N",
+            "text": "It reached out and caught the edge of the bag."
+          }
+        ]
+      },
+      {
+        "sceneId": "SC12",
+        "sentences": [
+          {
+            "sentenceId": "SC12_ST01_N",
+            "text": "With a soft tug, the plastic bag came off."
+          },
+          {
+            "sentenceId": "SC12_ST02_N",
+            "text": "The machine collected the dangerous waste."
+          }
+        ]
+      },
+      {
+        "sceneId": "SC13",
+        "sentences": [
+          {
+            "sentenceId": "SC13_ST01_N",
+            "text": "Instantly, the fish's lamp shone like a star."
+          },
+          {
+            "sentenceId": "SC13_ST02_N",
+            "text": "The darkness faded away in a golden glow."
+          }
+        ]
+      },
+      {
+        "sceneId": "SC14",
+        "sentences": [
+          {
+            "sentenceId": "SC14_ST01_N",
+            "text": "The anglerfish wiggled her fins."
+          },
+          {
+            "sentenceId": "SC14_ST02_N",
+            "text": "She looked at the submarine as if saying, \"Thank you.\""
+          }
+        ]
+      },
+      {
+        "sceneId": "SC15",
+        "sentences": [
+          {
+            "sentenceId": "SC15_ST01_N",
+            "text": "\"Her light is back,\" Kira whispered."
+          },
+          {
+            "sentenceId": "SC15_ST02_N",
+            "text": "Toby smiled at the glowing sea."
+          }
+        ]
+      },
+      {
+        "sceneId": "SC16",
+        "sentences": [
+          {
+            "sentenceId": "SC16_ST01_N",
+            "text": "The Aurora moved on to the next job."
+          },
+          {
+            "sentenceId": "SC16_ST02_N",
+            "text": "One small light was enough to light the way."
+          }
+        ]
+      }
+    ]
+  },
+  "assets": {
+    "imageBasePath": "Image/",
+    "audioBasePath": "Audio/",
+    "coverBasePath": "Cover/",
+    "backgroundImage": "",
+    "coverImage": "Cover/OG0049_Cover_L_I.webp",
+    "hintCharacter": "Assets/BKTK_Characters_Bookey.png"
+  },
+  "storyGrammarAxes": [
+    {
+      "key": "consequence",
+      "labelEn": "Consequence",
+      "labelKo": "결과 이해"
+    },
+    {
+      "key": "setting",
+      "labelEn": "Setting",
+      "labelKo": "배경 이해"
+    },
+    {
+      "key": "initiating_event",
+      "labelEn": "Initiating Event",
+      "labelKo": "사건 시작"
+    },
+    {
+      "key": "attempt",
+      "labelEn": "Attempt",
+      "labelKo": "해결 행동"
+    },
+    {
+      "key": "reaction",
+      "labelEn": "Reaction",
+      "labelKo": "감정 반응"
+    },
+    {
+      "key": "internal_response",
+      "labelEn": "Internal Response",
+      "labelKo": "내면 추론"
+    }
+  ],
+  "questions": [
+    {
+      "qId": "OG0049_V3_Q01",
+      "number": 1,
+      "type": "story_sequence_drag",
+      "storyGrammar": "consequence",
+      "instruction": "Put the story scenes in order.",
+      "hint": "A deep-sea fish loses her light, and the team helps her.",
+      "resources": {
+        "images": [
+          {
+            "id": "SC01",
+            "path": "OG0049_SC01_I.webp",
+            "kind": "image",
+            "sceneId": "SC01",
+            "caption": "The deep ocean is dark"
+          },
+          {
+            "id": "SC06",
+            "path": "OG0049_SC06_I.webp",
+            "kind": "image",
+            "sceneId": "SC06",
+            "caption": "A bag covers the fish"
+          },
+          {
+            "id": "SC09",
+            "path": "OG0049_SC09_I.webp",
+            "kind": "image",
+            "sceneId": "SC09",
+            "caption": "Kira and Toby act"
+          },
+          {
+            "id": "SC12",
+            "path": "OG0049_SC12_I.webp",
+            "kind": "image",
+            "sceneId": "SC12",
+            "caption": "The bag comes off"
+          },
+          {
+            "id": "SC16",
+            "path": "OG0049_SC16_I.webp",
+            "kind": "image",
+            "sceneId": "SC16",
+            "caption": "The light guides the way"
+          }
+        ]
+      },
+      "interaction": {
+        "promptMode": "drag_sequence",
+        "items": [
+          "SC01",
+          "SC06",
+          "SC09",
+          "SC12",
+          "SC16"
+        ],
+        "correct": [
+          "SC01",
+          "SC06",
+          "SC09",
+          "SC12",
+          "SC16"
+        ]
+      },
+      "scoring": {
+        "type": "weighted_position",
+        "maxScore": 100,
+        "formula": "score = round(sum(weight_i * max(0, 1 - abs(placed_pos_i - correct_pos_i) * 0.5)) / sum(weights) * 100)",
+        "components": [
+          {
+            "key": "SC01",
+            "weight": 2.5,
+            "rule": "position_distance",
+            "correctValue": 1,
+            "rationale": "The deep ocean is dark"
+          },
+          {
+            "key": "SC06",
+            "weight": 1.5,
+            "rule": "position_distance",
+            "correctValue": 2,
+            "rationale": "A bag covers the fish"
+          },
+          {
+            "key": "SC09",
+            "weight": 1.5,
+            "rule": "position_distance",
+            "correctValue": 3,
+            "rationale": "Kira and Toby act"
+          },
+          {
+            "key": "SC12",
+            "weight": 1.5,
+            "rule": "position_distance",
+            "correctValue": 4,
+            "rationale": "The bag comes off"
+          },
+          {
+            "key": "SC16",
+            "weight": 2.5,
+            "rule": "position_distance",
+            "correctValue": 5,
+            "rationale": "The light guides the way"
+          }
+        ]
+      },
+      "diagnostics": [
+        {
+          "code": "consequence_sequence_gap",
+          "threshold": 70,
+          "messageKo": "사건의 흐름과 결과를 순서대로 다시 확인하는 연습이 필요합니다."
+        }
+      ],
+      "lrs": {
+        "verb": "answered",
+        "objectId": "quiz_OG0049_v3_Q01_consequence",
+        "resultFields": [
+          "score_raw",
+          "scene_order",
+          "hint_used"
+        ]
+      }
+    },
+    {
+      "qId": "OG0049_V3_Q02",
+      "number": 2,
+      "type": "setting_slot_drag",
+      "storyGrammar": "setting",
+      "instruction": "Look at the picture. Fill in the boxes.",
+      "hint": "Who is there? Where does the story start?",
+      "resources": {
+        "images": [
+          {
+            "id": "SC04",
+            "path": "OG0049_SC04_I.webp",
+            "kind": "image",
+            "sceneId": "SC04"
+          }
+        ],
+        "scene": "SC04"
+      },
+      "interaction": {
+        "promptMode": "slot_drag",
+        "slots": [
+          {
+            "key": "who",
+            "label": "Who?",
+            "correct": "aurora_submarine",
+            "weight": 2.5
+          },
+          {
+            "key": "where",
+            "label": "Where?",
+            "correct": "dark_canyon",
+            "weight": 2.0
+          },
+          {
+            "key": "at_first",
+            "label": "At first...",
+            "correct": "followed_light",
+            "weight": 1.5
+          }
+        ],
+        "items": [
+          {
+            "key": "aurora_submarine",
+            "text": "the Aurora submarine",
+            "slot": "who",
+            "diagnostic": ""
+          },
+          {
+            "key": "anglerfish",
+            "text": "the anglerfish",
+            "slot": "who",
+            "diagnostic": "도움을 받는 대상을 초반 탐사 주체로 혼동합니다."
+          },
+          {
+            "key": "dark_canyon",
+            "text": "into the dark canyon",
+            "slot": "where",
+            "diagnostic": ""
+          },
+          {
+            "key": "jagged_cave",
+            "text": "near a jagged cave",
+            "slot": "where",
+            "diagnostic": "위기 장소를 이야기의 처음 배경으로 혼동합니다."
+          },
+          {
+            "key": "followed_light",
+            "text": "followed the light",
+            "slot": "at_first",
+            "diagnostic": ""
+          },
+          {
+            "key": "remove_bag",
+            "text": "remove the plastic bag",
+            "slot": "at_first",
+            "diagnostic": "해결 행동을 처음 상황으로 혼동합니다."
+          }
+        ],
+        "correct": {
+          "who": "aurora_submarine",
+          "where": "dark_canyon",
+          "at_first": "followed_light"
+        }
+      },
+      "scoring": {
+        "type": "weighted_slot_match",
+        "maxScore": 100,
+        "formula": "score = round(sum(slot_weight * (1 if exact card else .35 if same slot category else 0)) / sum(weights) * 100)",
+        "components": [
+          {
+            "key": "who",
+            "weight": 2.5,
+            "rule": "slot_match",
+            "correctValue": "aurora_submarine",
+            "partialCredit": 0.35,
+            "rationale": "Identifies Who? in the opening setting."
+          },
+          {
+            "key": "where",
+            "weight": 2.0,
+            "rule": "slot_match",
+            "correctValue": "dark_canyon",
+            "partialCredit": 0.35,
+            "rationale": "Identifies Where? in the opening setting."
+          },
+          {
+            "key": "at_first",
+            "weight": 1.5,
+            "rule": "slot_match",
+            "correctValue": "followed_light",
+            "partialCredit": 0.35,
+            "rationale": "Identifies At first... in the opening setting."
+          }
+        ]
+      },
+      "diagnostics": [
+        {
+          "code": "setting_gap",
+          "threshold": 70,
+          "messageKo": "이야기의 처음 장면에서 인물, 장소, 처음 상황을 구분하는 연습이 필요합니다."
+        }
+      ],
+      "lrs": {
+        "verb": "answered",
+        "objectId": "quiz_OG0049_v3_Q02_setting",
+        "resultFields": [
+          "score_raw",
+          "slot_values",
+          "hint_used"
+        ]
+      }
+    },
+    {
+      "qId": "OG0049_V3_Q03",
+      "number": 3,
+      "type": "listen_scene_mcq",
+      "storyGrammar": "initiating_event",
+      "instruction": "Listen. Which scene starts the problem?",
+      "hint": "Listen for the real problem.",
+      "resources": {
+        "images": [
+          {
+            "id": "SC02",
+            "path": "OG0049_SC02_I.webp",
+            "kind": "image",
+            "sceneId": "SC02"
+          },
+          {
+            "id": "SC06",
+            "path": "OG0049_SC06_I.webp",
+            "kind": "image",
+            "sceneId": "SC06"
+          },
+          {
+            "id": "SC09",
+            "path": "OG0049_SC09_I.webp",
+            "kind": "image",
+            "sceneId": "SC09"
+          },
+          {
+            "id": "SC13",
+            "path": "OG0049_SC13_I.webp",
+            "kind": "image",
+            "sceneId": "SC13"
+          }
+        ],
+        "audio": {
+          "id": "SC06_ST01_N_A",
+          "path": "OG0049_SC06_ST01_N_A.mp3",
+          "kind": "audio",
+          "sceneId": "SC06",
+          "sentenceId": "SC06_ST01_N"
+        }
+      },
+      "interaction": {
+        "promptMode": "image_mcq",
+        "options": [
+          {
+            "key": "A",
+            "text": "Kira sees a tiny golden light.",
+            "score": 30,
+            "isCorrect": false,
+            "diagnostic": "문제의 단서와 문제 자체를 혼동합니다.",
+            "scene": "SC02"
+          },
+          {
+            "key": "B",
+            "text": "A plastic bag covers the fish.",
+            "score": 100,
+            "isCorrect": true,
+            "diagnostic": "",
+            "scene": "SC06"
+          },
+          {
+            "key": "C",
+            "text": "Kira and Toby decide to help.",
+            "score": 25,
+            "isCorrect": false,
+            "diagnostic": "문제 이후의 대응 장면을 사건 시작으로 혼동합니다.",
+            "scene": "SC09"
+          },
+          {
+            "key": "D",
+            "text": "The fish's lamp shines again.",
+            "score": 0,
+            "isCorrect": false,
+            "diagnostic": "해결 장면을 사건 시작으로 혼동합니다.",
+            "scene": "SC13"
+          }
+        ],
+        "correct": "B"
+      },
+      "scoring": {
+        "type": "fixed_option_score",
+        "maxScore": 100,
+        "formula": "score = selected_option.score",
+        "components": [
+          {
+            "key": "A",
+            "weight": 30,
+            "rule": "option_score",
+            "correctValue": false,
+            "rationale": "문제의 단서와 문제 자체를 혼동합니다."
+          },
+          {
+            "key": "B",
+            "weight": 100,
+            "rule": "option_score",
+            "correctValue": true,
+            "rationale": "Correct initiating event scene."
+          },
+          {
+            "key": "C",
+            "weight": 25,
+            "rule": "option_score",
+            "correctValue": false,
+            "rationale": "문제 이후의 대응 장면을 사건 시작으로 혼동합니다."
+          },
+          {
+            "key": "D",
+            "weight": 0,
+            "rule": "option_score",
+            "correctValue": false,
+            "rationale": "해결 장면을 사건 시작으로 혼동합니다."
+          }
+        ]
+      },
+      "diagnostics": [
+        {
+          "code": "initiating_event_gap",
+          "threshold": 70,
+          "messageKo": "문제가 시작되는 장면과 다른 장면을 구분하는 연습이 필요합니다."
+        }
+      ],
+      "lrs": {
+        "verb": "answered",
+        "objectId": "quiz_OG0049_v3_Q03_initiating_event",
+        "resultFields": [
+          "score_raw",
+          "option_selected",
+          "audio_src",
+          "hint_used"
+        ]
+      }
+    },
+    {
+      "qId": "OG0049_V3_Q04",
+      "number": 4,
+      "type": "scene_word_unscramble",
+      "storyGrammar": "attempt",
+      "instruction": "Put the story words in order.",
+      "hint": "Build the sentence about Toby's rescue action.",
+      "resources": {
+        "images": [
+          {
+            "id": "SC09",
+            "path": "OG0049_SC09_I.webp",
+            "kind": "image",
+            "sceneId": "SC09"
+          }
+        ],
+        "scene": "SC09"
+      },
+      "interaction": {
+        "promptMode": "word_unscramble",
+        "items": [
+          "arms.",
+          "robot",
+          "silver",
+          "the submarine's",
+          "opened",
+          "Toby",
+          "Diver"
+        ],
+        "correct": [
+          "Diver",
+          "Toby",
+          "opened",
+          "the submarine's",
+          "silver",
+          "robot",
+          "arms."
+        ]
+      },
+      "scoring": {
+        "type": "weighted_word_position",
+        "maxScore": 100,
+        "formula": "score = round(sum(weight[word] if submitted_pos == correct_pos) / sum(weights) * 100)",
+        "components": [
+          {
+            "key": "Diver",
+            "weight": 2.5,
+            "rule": "exact_position",
+            "correctValue": 1,
+            "rationale": "Actor/action/result word order."
+          },
+          {
+            "key": "Toby",
+            "weight": 2.5,
+            "rule": "exact_position",
+            "correctValue": 2,
+            "rationale": "Actor/action/result word order."
+          },
+          {
+            "key": "opened",
+            "weight": 1.0,
+            "rule": "exact_position",
+            "correctValue": 3,
+            "rationale": "Actor/action/result word order."
+          },
+          {
+            "key": "the submarine's",
+            "weight": 1.0,
+            "rule": "exact_position",
+            "correctValue": 4,
+            "rationale": "Actor/action/result word order."
+          },
+          {
+            "key": "silver",
+            "weight": 1.0,
+            "rule": "exact_position",
+            "correctValue": 5,
+            "rationale": "Actor/action/result word order."
+          },
+          {
+            "key": "robot",
+            "weight": 1.0,
+            "rule": "exact_position",
+            "correctValue": 6,
+            "rationale": "Actor/action/result word order."
+          },
+          {
+            "key": "arms.",
+            "weight": 2.5,
+            "rule": "exact_position",
+            "correctValue": 7,
+            "rationale": "Actor/action/result word order."
+          }
+        ]
+      },
+      "diagnostics": [
+        {
+          "code": "attempt_sentence_gap",
+          "threshold": 70,
+          "messageKo": "인물이 문제를 해결하려고 한 행동 문장을 순서대로 구성하는 연습이 필요합니다."
+        }
+      ],
+      "lrs": {
+        "verb": "answered",
+        "objectId": "quiz_OG0049_v3_Q04_attempt",
+        "resultFields": [
+          "score_raw",
+          "word_order",
+          "hint_used"
+        ]
+      }
+    },
+    {
+      "qId": "OG0049_V3_Q05",
+      "number": 5,
+      "type": "emotion_mcq",
+      "storyGrammar": "reaction",
+      "instruction": "How does the anglerfish feel here?",
+      "hint": "The fish is near danger. How does she feel?",
+      "resources": {
+        "images": [
+          {
+            "id": "SC08",
+            "path": "OG0049_SC08_I.webp",
+            "kind": "image",
+            "sceneId": "SC08"
+          }
+        ],
+        "scene": "SC08",
+        "emotionSource": "Neutral, Sad"
+      },
+      "interaction": {
+        "promptMode": "text_mcq",
+        "options": [
+          {
+            "key": "A",
+            "text": "afraid",
+            "score": 100,
+            "isCorrect": true,
+            "diagnostic": ""
+          },
+          {
+            "key": "B",
+            "text": "happy",
+            "score": 0,
+            "isCorrect": false,
+            "diagnostic": "해결 이후 감정을 위기 장면에 적용합니다."
+          },
+          {
+            "key": "C",
+            "text": "angry",
+            "score": 30,
+            "isCorrect": false,
+            "diagnostic": "위기감은 파악했지만 두려움과 분노를 혼동합니다."
+          },
+          {
+            "key": "D",
+            "text": "proud",
+            "score": 10,
+            "isCorrect": false,
+            "diagnostic": "구조 이후의 감정을 현재 장면에 투영합니다."
+          }
+        ],
+        "correct": "A"
+      },
+      "scoring": {
+        "type": "fixed_option_score",
+        "maxScore": 100,
+        "formula": "score = selected_option.score",
+        "components": [
+          {
+            "key": "A",
+            "weight": 100,
+            "rule": "option_score",
+            "correctValue": true,
+            "rationale": "Correct reaction/emotion."
+          },
+          {
+            "key": "B",
+            "weight": 0,
+            "rule": "option_score",
+            "correctValue": false,
+            "rationale": "해결 이후 감정을 위기 장면에 적용합니다."
+          },
+          {
+            "key": "C",
+            "weight": 30,
+            "rule": "option_score",
+            "correctValue": false,
+            "rationale": "위기감은 파악했지만 두려움과 분노를 혼동합니다."
+          },
+          {
+            "key": "D",
+            "weight": 10,
+            "rule": "option_score",
+            "correctValue": false,
+            "rationale": "구조 이후의 감정을 현재 장면에 투영합니다."
+          }
+        ]
+      },
+      "diagnostics": [
+        {
+          "code": "reaction_emotion_gap",
+          "threshold": 70,
+          "messageKo": "장면의 사건과 인물의 감정 반응을 연결하는 연습이 필요합니다."
+        }
+      ],
+      "lrs": {
+        "verb": "answered",
+        "objectId": "quiz_OG0049_v3_Q05_reaction",
+        "resultFields": [
+          "score_raw",
+          "option_selected",
+          "hint_used"
+        ]
+      }
+    },
+    {
+      "qId": "OG0049_V3_Q06",
+      "number": 6,
+      "type": "internal_response_mcq",
+      "storyGrammar": "internal_response",
+      "instruction": "What is Kira thinking?",
+      "hint": "Think about what Kira learns about trash.",
+      "resources": {
+        "images": [
+          {
+            "id": "SC15",
+            "path": "OG0049_SC15_I.webp",
+            "kind": "image",
+            "sceneId": "SC15"
+          }
+        ],
+        "scene": "SC15"
+      },
+      "interaction": {
+        "promptMode": "text_mcq",
+        "options": [
+          {
+            "key": "A",
+            "text": "We should keep the ocean clean.",
+            "score": 100,
+            "isCorrect": true,
+            "diagnostic": ""
+          },
+          {
+            "key": "B",
+            "text": "Plastic bags are not dangerous.",
+            "score": 0,
+            "isCorrect": false,
+            "diagnostic": "이야기의 핵심 깨달음과 반대되는 생각을 선택합니다."
+          },
+          {
+            "key": "C",
+            "text": "One fish is not important.",
+            "score": 10,
+            "isCorrect": false,
+            "diagnostic": "인물의 책임감과 생명 보호 의도를 약하게 이해함"
+          },
+          {
+            "key": "D",
+            "text": "We should leave the trash in the sea.",
+            "score": 0,
+            "isCorrect": false,
+            "diagnostic": "환경 보호 메시지와 반대되는 생각을 선택합니다."
+          }
+        ],
+        "correct": "A"
+      },
+      "scoring": {
+        "type": "fixed_option_score",
+        "maxScore": 100,
+        "formula": "score = selected_option.score",
+        "components": [
+          {
+            "key": "A",
+            "weight": 100,
+            "rule": "option_score",
+            "correctValue": true,
+            "rationale": "Correct internal response."
+          },
+          {
+            "key": "B",
+            "weight": 0,
+            "rule": "option_score",
+            "correctValue": false,
+            "rationale": "이야기의 핵심 깨달음과 반대되는 생각을 선택합니다."
+          },
+          {
+            "key": "C",
+            "weight": 10,
+            "rule": "option_score",
+            "correctValue": false,
+            "rationale": "인물의 책임감과 생명 보호 의도를 약하게 이해함"
+          },
+          {
+            "key": "D",
+            "weight": 0,
+            "rule": "option_score",
+            "correctValue": false,
+            "rationale": "환경 보호 메시지와 반대되는 생각을 선택합니다."
+          }
+        ]
+      },
+      "diagnostics": [
+        {
+          "code": "internal_response_gap",
+          "threshold": 70,
+          "messageKo": "인물의 생각, 의도, 깨달음을 장면 근거로 추론하는 연습이 필요합니다."
+        }
+      ],
+      "lrs": {
+        "verb": "answered",
+        "objectId": "quiz_OG0049_v3_Q06_internal_response",
+        "resultFields": [
+          "score_raw",
+          "option_selected",
+          "hint_used"
+        ]
+      }
+    }
+  ],
+  "reporting": {
+    "overallFormula": "overall = average(consequence, setting, initiating_event, attempt, reaction, internal_response)",
+    "masteryBands": [
+      {
+        "key": "stable",
+        "min": 85,
+        "max": 100,
+        "labelKo": "안정"
+      },
+      {
+        "key": "developing",
+        "min": 70,
+        "max": 84,
+        "labelKo": "발달 중"
+      },
+      {
+        "key": "shaky",
+        "min": 50,
+        "max": 69,
+        "labelKo": "흔들림"
+      },
+      {
+        "key": "focus",
+        "min": 0,
+        "max": 49,
+        "labelKo": "집중 보완"
+      }
+    ]
+  },
+  "generation": {
+    "provider": "codex",
+    "model": "manual-v3-logic",
+    "promptVersion": "story_grammar_v3",
+    "createdAt": "2026-07-08",
+    "notes": "Generated directly from Resources_0708."
+  }
+}
